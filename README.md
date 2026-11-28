@@ -2,9 +2,11 @@
 
 macOS location-testing app for a USB-connected iPhone, built by CT Web Solutions.
 
-[Download Phantom 1.1.0 for Apple Silicon](https://phantom-location.vercel.app/) · [Release notes](RELEASE_NOTES_1.1.0.md)
+[Phantom membership status](https://ctwebsolutions.com/resources#phantom) · [Release notes](RELEASE_NOTES_1.1.0.md)
 
-The download bundles its Python runtime. No Python installation is required for the packaged app. The app is ad-hoc signed, not Apple-notarized. A trusted iPhone with Developer Mode is required; USB compatibility must be checked on the target iOS version.
+Public installer downloads have ended, and checkout is not open yet.
+
+The historical 1.1.0 package bundled its Python runtime and was ad-hoc signed, not Apple-notarized. A trusted iPhone with Developer Mode is required; USB compatibility must be checked on the target iOS version.
 
 ## Development
 
